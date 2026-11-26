@@ -228,11 +228,11 @@ export const INITIAL_ORDERS = [
 ];
 
 export const INITIAL_RIDERS = [
-  { id: 'R-04', name: 'Sabbir Hossain', phone: '+8801711-102938', zone: 'Banani & DOHS', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rating: 4.92, acceptanceRate: 96, completionRate: 99, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 4850, mapX: 56, mapY: 39, device: 'Samsung A54 · Android 14' },
-  { id: 'R-11', name: 'Ariful Islam', phone: '+8801819-445566', zone: 'Gulshan 1 & 2', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rating: 4.88, acceptanceRate: 94, completionRate: 98, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 2150, mapX: 49, mapY: 51, device: 'Redmi Note 13 · Android 14' },
-  { id: 'R-19', name: 'Kamrul Hasan', phone: '+8801914-778899', zone: 'Uttara Sector 1-14', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: false, frontCarrierVerified: false, rating: 4.75, acceptanceRate: 89, completionRate: 95, vehicle: 'Walton Takyon EV (Owned)', codInHandBdt: 6420, mapX: 45, mapY: 16, device: 'Realme 11 · Android 13' },
-  { id: 'R-23', name: 'Jahidul Alam', phone: '+8801612-334455', zone: 'Mirpur 10 & Pallabi', kycStatus: 'APPROVED', isOnline: false, multiServiceEnabled: true, frontCarrierVerified: true, rating: 4.81, acceptanceRate: 91, completionRate: 97, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 950, mapX: 31, mapY: 35, device: 'Pixel 6a · Android 15' },
-  { id: 'R-28', name: 'Mahfuzur Rahman', phone: '+8801718-990011', zone: 'Motijheel & Paltan', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rating: 4.95, acceptanceRate: 98, completionRate: 100, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 3190, mapX: 65, mapY: 72, device: 'Vivo V29 · Android 14' },
+  { id: 'R-04', name: 'Sabbir Hossain', phone: '+8801711-102938', zone: 'Banani & DOHS', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rearCarrierVerified: true, rating: 4.92, acceptanceRate: 96, completionRate: 99, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 4850, lat: 23.7937, lng: 90.4066, mapX: 56, mapY: 39, deviceId: 'dev-r04', device: 'Samsung A54 · Android 14' },
+  { id: 'R-11', name: 'Ariful Islam', phone: '+8801819-445566', zone: 'Gulshan 1 & 2', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rearCarrierVerified: true, rating: 4.88, acceptanceRate: 94, completionRate: 98, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 2150, lat: 23.7925, lng: 90.4078, mapX: 49, mapY: 51, deviceId: 'dev-r11', device: 'Redmi Note 13 · Android 14' },
+  { id: 'R-19', name: 'Kamrul Hasan', phone: '+8801914-778899', zone: 'Uttara Sector 1-14', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: false, frontCarrierVerified: false, rearCarrierVerified: true, rating: 4.75, acceptanceRate: 89, completionRate: 95, vehicle: 'Walton Takyon EV (Owned)', codInHandBdt: 6420, lat: 23.8759, lng: 90.3795, mapX: 45, mapY: 16, deviceId: 'dev-r19', device: 'Realme 11 · Android 13' },
+  { id: 'R-23', name: 'Jahidul Alam', phone: '+8801612-334455', zone: 'Mirpur 10 & Pallabi', kycStatus: 'APPROVED', isOnline: false, multiServiceEnabled: true, frontCarrierVerified: true, rearCarrierVerified: true, rating: 4.81, acceptanceRate: 91, completionRate: 97, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 950, lat: 23.8069, lng: 90.3687, mapX: 31, mapY: 35, deviceId: 'dev-r23', device: 'Pixel 6a · Android 15' },
+  { id: 'R-28', name: 'Mahfuzur Rahman', phone: '+8801718-990011', zone: 'Motijheel & Paltan', kycStatus: 'APPROVED', isOnline: true, multiServiceEnabled: true, frontCarrierVerified: true, rearCarrierVerified: true, rating: 4.95, acceptanceRate: 98, completionRate: 100, vehicle: 'Glafit GFR-02 (Fleet)', codInHandBdt: 3190, lat: 23.7330, lng: 90.4172, mapX: 65, mapY: 72, deviceId: 'dev-r28', device: 'Vivo V29 · Android 14' },
 ];
 
 export const INITIAL_MERCHANTS = [
@@ -314,6 +314,8 @@ export const INITIAL_SOS = [
     emergencyPhone: '+8801711-009988 (Brother - Rafiq)',
     zone: 'Gulshan 1 & 2',
     coords: '23.7889° N, 90.4125° E (Near Shooting Club)',
+    lat: 23.7889,
+    lng: 90.4125,
     orderRef: 'Batch MSB-309 (Ride RD-77310)',
     reason: 'Minor traffic obstruction & passenger route dispute',
     status: 'ACTIVE',
